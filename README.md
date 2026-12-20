@@ -1,4 +1,4 @@
-# Hi, I'm Abdur Rahman 👋
+# Hi, I'm Abdur Rahman
 
 **Full-Stack Laravel Developer** with 4+ years of experience building online stores, marketplaces, and business systems.
 
